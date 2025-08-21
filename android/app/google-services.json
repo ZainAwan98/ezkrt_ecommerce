@@ -1,0 +1,71 @@
+{
+  "project_info": {
+    "project_number": "329966756794",
+    "project_id": "ezkrt-b2c",
+    "storage_bucket": "ezkrt-b2c.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:329966756794:android:f09de039f5e965aa2c7383",
+        "android_client_info": {
+          "package_name": "com.ezkrt.ae.b2c"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "329966756794-1ltqhq5kfmumvjub48cibdh4iae1e8cl.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.ezkrt.ae.b2c",
+            "certificate_hash": "1c4f348f68dbad7a66b8602514380b96718b33e3"
+          }
+        },
+        {
+          "client_id": "329966756794-l8ne7prc42nco35qm7b1sol5r657km4l.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.ezkrt.ae.b2c",
+            "certificate_hash": "e82a05cf0691eb79f89424a881cfdbb04892473e"
+          }
+        },
+        {
+          "client_id": "329966756794-u4df37km64l0sj67iahbad2b83rp7mvl.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.ezkrt.ae.b2c",
+            "certificate_hash": "54ba12528cadd5a9c035a191bda748c1b1e1dbfe"
+          }
+        },
+        {
+          "client_id": "329966756794-gsfai8dhdi8d2mbt06rd6oikpiteomkm.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCtsDSPjt-wN0yu1CQVPWlS-FhaCaN6rkk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "329966756794-5l50fgq7at0iges5jmkou6fp32dh8qqp.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "329966756794-br85mgaqpg0nitosdabue02m96qptbot.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.ezkrt.ae.b2c"
+              }
+            }
+          ]
+        }
+      },
+      "admob_app_id": "ca-app-pub-1286538674575470~5961547070"
+    }
+  ],
+  "configuration_version": "1"
+}

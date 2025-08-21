@@ -1,0 +1,25 @@
+part of 'registration_bloc.dart';
+
+abstract class RegistrationState extends Equatable {}
+
+class RegistrationInitial extends RegistrationState {
+  @override
+  List<Object> get props => [];
+}
+
+class RegistrationLoading extends RegistrationState {
+  @override
+  List<Object> get props => [];
+}
+
+class RegistrationSuccess extends RegistrationState {
+  @override
+  List<Object> get props => [];
+}
+
+class RegistrationError extends RegistrationState {
+  String error;
+  RegistrationError(this.error);
+  @override
+  List<Object> get props => [error];
+}
